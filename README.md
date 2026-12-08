@@ -13,7 +13,7 @@
 
 - You can connect with me via <a href="" target="blank">Facebook</a> or <a href="" target="blank">Linkedin</a>
 
-<h3 align="left">My Language and Tools:</h3>
+<!-- <h3 align="left">My Language and Tools:</h3>
 <p align="left"> 
   <a href="https://spring.io/" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> 
@@ -39,4 +39,4 @@
     <a href="https://prelogin-authoring.netacad.com/courses/packet-tracer" target="_blank" rel="noreferrer">
     <img src="https://upload.wikimedia.org/wikipedia/en/d/dc/Cisco_Packet_Tracer_Icon.png" alt="packet-tracer" width="40" height="40"/>
   </a> 
-</p>
+</p> -->
